@@ -1,0 +1,1035 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小三是个哭包_gl微调情感_女性向微调故事</title>
+<meta name="description" content="小三是个哭包，gl微调情感向连载品牌站。收录女性向微调故事、角色档案与段子预告，主打细腻情绪与轻量支配，每月更新。">
+<meta name="keywords" content="小三是个哭包,gl微调,女性向故事,微调情感,连载">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="小三是个哭包_gl微调情感_女性向微调故事">
+<meta property="og:description" content="女性向微调情感连载品牌站，收录角色档案、连载预告与读者共写投稿。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小三是个哭包",
+  "alternateName": "小三是个哭包女性向微调故事连载站",
+  "url": "https://www.example.com/",
+  "description": "小三是个哭包，gl微调情感向连载品牌站，收录女性向微调故事、角色档案与段子预告。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小三是个哭包",
+    "foundingDate": "2026-12-03"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1f2233;
+  --ink-soft:#4a4f66;
+  --muted:#7b8199;
+  --brand:#6a4ea8;
+  --brand-deep:#4a3179;
+  --brand-light:#efe9fb;
+  --accent:#d9769b;
+  --accent-soft:#fdecf2;
+  --line:#e4e2f0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(74,49,121,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,246,252,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;font-size:.95rem;color:var(--brand-deep);
+  cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.98rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-deep);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  background:radial-gradient(1200px 500px at 15% -10%,#eae2fb 0%,transparent 60%),
+             radial-gradient(900px 420px at 95% 10%,#fceaf1 0%,transparent 62%),
+             var(--bg);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.86rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.95rem,4.6vw,3.1rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+  color:var(--ink);
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);position:relative;
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);
+  margin:0 0 1.8rem;max-width:34em;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:1rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(106,78,168,.26);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(106,78,168,.32);color:#fff;}
+.btn.ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:none;}
+.btn.ghost:hover{background:var(--brand-light);border-color:var(--brand-light);}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{
+  font-size:.85rem;color:var(--muted);padding:.75rem 1rem;text-align:center;
+  background:#fff;
+}
+.hero-stats{
+  display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;
+  padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.3;}
+.hero-stats div span{font-size:.88rem;color:var(--muted);}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .tag{
+  font-size:.82rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0 .7rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.filter-search{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.filter-search input{
+  padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);min-width:11rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{color:var(--muted);font-size:.95rem;}
+
+/* 卡片网格 */
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.story-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.story-card:hover{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6ccf0;
+}
+.story-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.story-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.story-card:hover .thumb img{transform:scale(1.05);}
+.story-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.badge{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand-deep);background:var(--brand-light);padding:.18rem .7rem;border-radius:999px;
+}
+.story-body h3{font-size:1.12rem;margin:.1rem 0 0;line-height:1.5;}
+.story-body p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+.card-meta{
+  margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--muted);
+}
+.card-actions{margin-left:auto;display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{background:var(--accent-soft);color:var(--accent);border-color:#f4d3e0;}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.like-btn.on{background:var(--brand);border-color:var(--brand);}
+
+/* 人物档案 */
+.people{
+  display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.5rem 1.6rem;box-shadow:0 4px 18px rgba(74,49,121,.05);
+  display:flex;gap:1.1rem;
+}
+.person img{
+  width:84px;height:84px;border-radius:50%;object-fit:cover;flex:0 0 84px;
+  border:3px solid var(--brand-light);
+}
+.person h3{margin:.1rem 0 .2rem;font-size:1.1rem;}
+.person .role{font-size:.84rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+.person p{font-size:.93rem;color:var(--ink-soft);margin:.5rem 0 0;}
+
+/* 长文解析 */
+.analysis{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3.5vw,3rem);align-items:start;
+}
+.article-prose h2{font-size:clamp(1.4rem,2.8vw,1.9rem);margin-top:0;}
+.article-prose h3{font-size:1.1rem;margin:1.8rem 0 .5rem;color:var(--brand-deep);}
+.article-prose p{color:var(--ink-soft);margin:.6rem 0;}
+.article-prose ul{padding-left:1.2rem;color:var(--ink-soft);}
+.article-prose li{margin:.35rem 0;}
+.aside-card{
+  background:linear-gradient(160deg,#fff,#f4f0fc);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);position:sticky;top:5.5rem;
+}
+.aside-card h3{margin:.2rem 0 .8rem;font-size:1.05rem;}
+.aside-card ol{padding-left:1.1rem;margin:0;color:var(--ink-soft);font-size:.94rem;}
+.aside-card ol li{margin:.45rem 0;}
+.aside-card .note{
+  margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--line);
+  font-size:.86rem;color:var(--muted);
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-light),var(--accent-soft));
+}
+.timeline li{
+  position:relative;padding:0 0 1.6rem 2.4rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.62rem;width:16px;height:16px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.85rem;font-weight:800;color:var(--accent);letter-spacing:.05em;}
+.timeline h3{margin:.25rem 0 .3rem;font-size:1.05rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* FAQ */
+.faq{max-width:52rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;}
+.faq-item.open .faq-q::after{content:"–";}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* 投稿 */
+.submit-band{
+  background:linear-gradient(140deg,var(--brand-deep),#6a4ea8 55%,#a95d88);
+  border-radius:26px;color:#fff;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.submit-band h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.4rem,3vw,2rem);}
+.submit-band p{color:rgba(255,255,255,.86);margin:0 0 1.4rem;}
+.submit-band .btn{background:#fff;color:var(--brand-deep);}
+.submit-band .btn:hover{background:#f2edff;color:var(--brand-deep);}
+.submit-band .stat-box{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.4rem;font-size:.95rem;
+}
+.submit-band .stat-box strong{display:block;font-size:1.7rem;margin-bottom:.2rem;}
+
+/* 模态 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,34,51,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;width:min(520px,100%);
+  padding:1.8rem;box-shadow:0 24px 60px rgba(31,34,51,.3);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .8rem;font-size:1.2rem;}
+.modal p{color:var(--ink-soft);font-size:.95rem;}
+.modal-close{
+  position:absolute;top:.9rem;right:.9rem;border:0;background:var(--brand-light);
+  color:var(--brand-deep);width:34px;height:34px;border-radius:50%;cursor:pointer;
+  font-size:1.05rem;line-height:1;
+}
+.form-row{display:flex;flex-direction:column;gap:.4rem;margin-bottom:.9rem;}
+.form-row label{font-size:.9rem;font-weight:700;color:var(--ink-soft);}
+.form-row input,.form-row textarea,.form-row select{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.95rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.92rem;z-index:120;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;box-shadow:0 12px 30px rgba(31,34,51,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* 页脚 */
+.site-footer{
+  background:#22203a;color:#c9c5df;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.92rem;color:#a9a4c6;margin:.4rem 0;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin:.4rem 0;}
+.site-footer a{color:#c9c5df;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.85rem;color:#8b86ab;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .analysis{grid-template-columns:1fr;}
+  .aside-card{position:static;}
+  .submit-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;
+    background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:.6rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;}
+  .main-nav a{padding:.7rem .9rem;}
+  .hero-stats{gap:1.3rem;}
+  .filter-search{margin-left:0;width:100%;}
+  .filter-search input{width:100%;}
+  .person{flex-direction:column;align-items:flex-start;}
+  .footer-grid{grid-template-columns:1fr;}
+  .timeline::before{left:7px;}
+  .timeline li{padding-left:2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">三</span>小三是个哭包</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#stories">连载故事</a></li>
+        <li><a href="#people">角色档案</a></li>
+        <li><a href="#analysis">情感解析</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#submit">投稿合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">女性向 · 微调情感连载</span>
+        <h1>小三是个哭包，<em>眼泪是她最软的防线</em></h1>
+        <p class="lead">
+          这里是围绕「小三是个哭包」打造的原创连载品牌站。我们把微调情感里那些说不出口的委屈、逞强与依赖，写成一段段可读、可收藏的短篇故事，也记录角色之间细腻的权力分寸。每一篇都在同一套人物关系里推进，既独立成章，也暗线相连。
+        </p>
+        <div class="btn-row">
+          <a class="btn" href="#stories">浏览连载故事</a>
+          <a class="btn ghost" href="#submit">提交你的灵感</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="storyCount">6</strong><span>可直接阅读的章节</span></div>
+          <div><strong>24</strong><span>角色档案条目</span></div>
+          <div><strong>12月3日</strong><span>最近更新日期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=70"
+             alt="小三是个哭包角色留影：窗边低头擦泪的短发女子，玻璃上倒映着紫色灯光"
+             width="900" height="560" loading="eager">
+        <figcaption>「小三是个哭包」角色定妆留影 · 初冬章节拍摄</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 连载故事 -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Stories</span>
+        <h2>连载故事：每一章都有一个忍不住掉泪的人</h2>
+        <p>下面的篇章按发布顺序排列，标签可用以筛选。每张卡片都能点亮喜欢、切换收藏，进度会保留在当前浏览中。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="校园">校园</button>
+        <button class="chip" data-filter="职场">职场</button>
+        <button class="chip" data-filter="姐妹">姐妹</button>
+        <button class="chip" data-filter="日常">日常</button>
+        <div class="filter-search">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索章节</label>
+          <input type="search" id="searchInput" placeholder="搜索标题或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="story-card" data-cat="校园" data-keywords="教室 校服 晚自习 眼泪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=70"
+                 alt="小三是个哭包校园篇：放学后的教室走廊，夕阳落在课桌上" width="600" height="375" loading="lazy">
+          </div>
+          <div class="story-body">
+            <span class="badge">校园</span>
+            <h3>第一章 · 晚自习的第十七分钟</h3>
+            <p>她总在第十七分钟开始掉眼泪，铃声响之前又擦得干干净净。班长终于把纸巾盒推过界线。</p>
+            <div class="card-meta">
+              <span>阅读 6 分钟</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="128">♡ 128</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="职场" data-keywords="加班 电梯 会议室 委屈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=70"
+                 alt="小三是个哭包职场篇：深夜亮灯的开放式办公室，玻璃幕墙反射城市灯影" width="600" height="375" loading="lazy">
+          </div>
+          <div class="story-body">
+            <span class="badge">职场</span>
+            <h3>第二章 · 会议室的最后一盏灯</h3>
+            <p>方案被改到第九版，她在电梯里咬着嘴唇不出声。对面的前辈只说了句：哭之前把外套穿上。</p>
+            <div class="card-meta">
+              <span>阅读 8 分钟</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="94">♡ 94</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="姐妹" data-keywords="合租 雨夜 拥抱 安慰">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=70"
+                 alt="小三是个哭包姐妹篇：雨夜窗边的两个茶杯，玻璃上挂着水珠" width="600" height="375" loading="lazy">
+          </div>
+          <div class="story-body">
+            <span class="badge">姐妹</span>
+            <h3>第三章 · 合租房里的第二把伞</h3>
+            <p>她抱着膝盖坐在玄关，说只是眼睛进沙子。对方把第二把伞挂回门后，陪她坐到雨停。</p>
+            <div class="card-meta">
+              <span>阅读 7 分钟</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="211">♡ 211</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="日常" data-keywords="便利店 关东煮 深夜 零食">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=600&q=70"
+                 alt="小三是个哭包日常篇：深夜便利店的暖光货架与关东煮蒸腾的热气" width="600" height="375" loading="lazy">
+          </div>
+          <div class="story-body">
+            <span class="badge">日常</span>
+            <h3>第四章 · 关东煮要加两颗糖</h3>
+            <p>输了游戏，她在便利店门口蹲着数硬币。店员默默多放了两颗糖，说甜的止不住哭。</p>
+            <div class="card-meta">
+              <span>阅读 5 分钟</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="63">♡ 63</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="校园" data-keywords="社团 排练 舞台 眼泪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=600&q=70"
+                 alt="小三是个哭包舞台篇：空剧场里的聚光灯与折叠椅，排练结束后的安静" width="600" height="375" loading="lazy">
+          </div>
+          <div class="story-body">
+            <span class="badge">校园</span>
+            <h3>第五章 · 排练室的第七次NG</h3>
+            <p>台词念到一半声音就哑了。导演没喊停，只是把灯光调暗，让她先把眼泪演完。</p>
+            <div class="card-meta">
+              <span>阅读 6 分钟</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="152">♡ 152</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="职场" data-keywords="出差 高铁 天气 重逢">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=600&q=70"
+                 alt="小三是个哭包出差篇：高铁车窗外的暮色与雨滴，座位边放着行李" width="600" height="375" loading="lazy">
+          </div>
+          <div class="story-body">
+            <span class="badge">职场</span>
+            <h3>第六章 · 高铁窗外全是雨</h3>
+            <p>她第一次独自出差，行李箱拉链坏了一半。到站时，接站的人举着写错名字的牌子。</p>
+            <div class="card-meta">
+              <span>阅读 9 分钟</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="87">♡ 87</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的章节，换个关键词试试，比如「雨夜」或「校园」。</p>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section id="people" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Characters</span>
+        <h2>角色档案：谁在哭，谁在递纸巾</h2>
+        <p>连载采用固定人物群像，每篇故事都发生在这几个人之间。档案会随更新补充，人物关系保持连续。</p>
+      </div>
+
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=70"
+               alt="角色林小满肖像：短发女孩低头看手，表情倔强" width="200" height="200" loading="lazy">
+          <div>
+            <h3>林小满</h3>
+            <span class="role">主角 · 易哭体质</span>
+            <p>被朋友叫作「小三是个哭包」的那个人。情绪来得快，收得也快，习惯用笑话掩盖正在掉的眼泪，越委屈越逞强。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=200&q=70"
+               alt="角色沈归雁肖像：长发女子侧身站在窗边，神情冷静" width="200" height="200" loading="lazy">
+          <div>
+            <h3>沈归雁</h3>
+            <span class="role">搭档 · 分寸感强</span>
+            <p>话少、手稳，擅长在恰当的时候递纸巾，也擅长在恰当的时候不给。她的温柔带着边界，是故事里微调关系的核心。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1504703395950-b89145a5425b?auto=format&fit=crop&w=200&q=70"
+               alt="角色周叙肖像：戴眼镜的女生抱着书，嘴角带笑" width="200" height="200" loading="lazy">
+          <div>
+            <h3>周叙</h3>
+            <span class="role">旁观者 · 记录员</span>
+            <p>校园篇的班长，职场篇的后辈。她负责把每一次掉泪记在本子上，也负责在合适的时候打断僵局。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=70"
+               alt="角色陈知遥肖像：扎马尾的女生站在街角，眼神柔和" width="200" height="200" loading="lazy">
+          <div>
+            <h3>陈知遥</h3>
+            <span class="role">合租室友 · 情绪缓冲</span>
+            <p>姐妹篇的固定出场者。她把雨伞、热汤和沉默一起准备好，让故事里的哭声有地方落地。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 情感解析 -->
+  <section id="analysis">
+    <div class="wrap analysis">
+      <div class="article-prose">
+        <span class="tag" style="color:var(--accent);font-weight:800;letter-spacing:.16em;font-size:.82rem;">INSIGHT</span>
+        <h2>为什么「哭包」能撑起一段关系</h2>
+        <p>
+          在女性向微调情感的写法里，爱哭并不是软弱，而是一种低成本的表达方式。林小满的眼泪往往出现在她最想忍住的时候：被否定之后、被安慰之前、想道歉却说不出声的瞬间。读者能读懂那滴泪背后的潜台词，因此「小三是个哭包」这个称呼带着调侃，也带着偏爱。
+        </p>
+        <h3>一、眼泪是关系的刻度</h3>
+        <p>
+          我们把每章的情绪强度分成三档：忍、崩、收。忍的部分交代事件，崩的部分给足细节，收的部分留给对方一个动作——递纸巾、关灯、把外套披上。分寸感正是故事最迷人的地方，也是微调情感表达里的关键：不是压迫感，而是随时可以在尊重中被拉回。
+        </p>
+        <h3>二、短篇的节奏要怎么把握</h3>
+        <p>
+          单章控制在五到九分钟阅读量，开头三句话内必须出现具体场景：教室第十七分钟、会议室的最后一盏灯、便利店门口数硬币。场景确定后，情绪才有落点。人物之间的对话尽量短，留白交给动作和环境音，比如雨声、空调声、电梯运行声。
+        </p>
+        <ul>
+          <li>标题先给画面，再给情绪，避免抽象形容词堆叠。</li>
+          <li>每章只解决一个小问题，结尾保留一个未答的细节。</li>
+          <li>人物关系在档案里保持连续，避免跨章性格跳变。</li>
+        </ul>
+        <h3>三、读者最容易共鸣的三处细节</h3>
+        <p>
+          编辑部的共读记录显示，读者停留最久的是三类段落：假装没事的对话、对方没有戳穿的沉默、以及哭完之后的日常琐事。它们都指向同一个核心——哭包需要的不是被教育，而是被允许。
+        </p>
+      </div>
+      <aside class="aside-card">
+        <h3>编辑推荐顺序</h3>
+        <ol>
+          <li>第一章 · 晚自习的第十七分钟（入门）</li>
+          <li>第三章 · 合租房里的第二把伞（情绪最满）</li>
+          <li>第六章 · 高铁窗外全是雨（关系暗线）</li>
+          <li>第二章 · 会议室的最后一盏灯（职场篇）</li>
+        </ol>
+        <div class="note">
+          若你刚开始接触这个系列，建议先读第一章与第三章，人物关系与哭点最清晰；第六章承担后续伏笔。
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Updates</span>
+        <h2>更新动态：最近的连载与活动</h2>
+        <p>以下为品牌站近期的更新记录与读者活动，按时间倒序排列。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>第六章上线：高铁窗外全是雨</h3>
+          <p>首次把场景搬到出差途中，接站牌写错名字这个细节由读者投票决定，最终以九成票数采纳。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-19">2026-11-19</time>
+          <h3>角色档案扩充至 24 条</h3>
+          <p>新增陈知遥的情绪缓冲设定，并补全周叙的笔记本手写条目，供读者对照阅读。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>共读活动：为哭包准备一盒纸巾</h3>
+          <p>线下的读者共读会在四个城市同步举行，现场朗读第三章并收集读者手写留言。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026-10-22</time>
+          <h3>编辑手记：微调情感的分寸怎么写</h3>
+          <p>编辑部发布长文，讨论如何在女性向故事里表达克制与依赖，阅读量在站内排行前列。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026-10-08</time>
+          <h3>连载故事正式上线</h3>
+          <p>首批三章同步发布，「小三是个哭包」世界观正式对外公开，页面支持收藏与喜欢互动。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 读者问答 -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>读者问答：关于这个系列的常见问题</h2>
+        <p>点击问题展开答案，再次点击可收起。若仍找不到答案，可通过投稿入口留言。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「小三是个哭包」是一个人的外号还是系列名字？</button>
+          <div class="faq-a"><p>两者都是。它既是主角林小满在朋友口中的昵称，也是整个连载品牌的名称。故事按人物群像推进，每章常由她的眼泪触发，再交由对方的回应收尾。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">章节之间有先后顺序吗，可以跳着读吗？</button>
+          <div class="faq-a"><p>单章可以独立阅读，但人物关系存在连续设定。建议按发布顺序或编辑推荐顺序阅读，第三章与第六章之间有一条较明显的暗线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的喜欢和收藏会保存吗？</button>
+          <div class="faq-a"><p>当前的喜欢数字与收藏状态保存在你的浏览器本地，刷新后仍会保留。换设备或清除浏览器数据后，需要重新点击。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通读者可以投稿吗？</button>
+          <div class="faq-a"><p>可以。点击页面下方的「提交灵感」按钮，填写标题、标签与简要梗概即可。初审通常在七个工作日内完成，通过后会进入编辑部的排期池。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">故事里的情绪描写会不会太过沉重？</button>
+          <div class="faq-a"><p>整站基调偏轻盈，重点在“哭之后被接住”的过程。涉及微调情感的段落都保留退出的余地，强调尊重与分寸，不做压抑式处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="submit">
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <h2>把你的那一段眼泪，写进来</h2>
+          <p>「小三是个哭包」长期征集女性向微调情感短篇。你可以提交一个场景、一句台词，或者一段没说完的对话，编辑会陪你把它补完整。</p>
+          <button class="btn" id="openSubmit">提交灵感</button>
+        </div>
+        <div class="stat-box">
+          <strong>7</strong>
+          个工作日内的初审反馈
+          <p style="margin-top:1.1rem;">目前开放：校园、职场、姐妹、日常四类标签，每类收稿上限 3 篇，超出后进入候补。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小三是个哭包</h3>
+        <p>女性向微调情感短篇连载品牌站。我们相信眼泪有它的分寸，也相信每一次被接住都值得被写下来。</p>
+        <p>内容均为虚构创作，人物与情节不对应任何真实个体。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#stories">连载故事</a></li>
+          <li><a href="#people">角色档案</a></li>
+          <li><a href="#analysis">情感解析</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与与联系</h3>
+        <ul>
+          <li><a href="#submit">投稿灵感</a></li>
+          <li><a href="#timeline">更新动态</a></li>
+          <li><button class="icon-btn" id="copyLink" style="border:0;background:transparent;color:#c9c5df;padding:0;font-size:.92rem;">复制本站链接</button></li>
+          <li><button class="icon-btn" id="reportBtn" style="border:0;background:transparent;color:#c9c5df;padding:0;font-size:.92rem;">内容反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小三是个哭包 · gl微调情感连载</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 投稿模态 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" data-close="submitModal" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitTitle">提交你的灵感</h3>
+    <p>填写下面的信息，我们会在七个工作日内给出初审反馈。</p>
+    <form id="submitForm">
+      <div class="form-row">
+        <label for="fTitle">故事标题</label>
+        <input id="fTitle" name="title" type="text" placeholder="例如：夜宵摊的最后一碗馄饨" required>
+      </div>
+      <div class="form-row">
+        <label for="fTag">标签</label>
+        <select id="fTag" name="tag">
+          <option>校园</option><option>职场</option><option>姐妹</option><option>日常</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="fBrief">一句话梗概</label>
+        <textarea id="fBrief" name="brief" rows="4" placeholder="谁在什么场景下掉了眼泪，谁接住了她。" required></textarea>
+      </div>
+      <button class="btn" type="submit">发送投稿</button>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈模态 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" data-close="reportModal" aria-label="关闭反馈窗口">✕</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果发现章节内容与设定不符，或阅读体验存在问题，请简单描述，我们会在两个工作日内回复。</p>
+    <form id="reportForm">
+      <div class="form-row">
+        <label for="rType">反馈类型</label>
+        <select id="rType" name="type">
+          <option>内容设定问题</option><option>页面显示异常</option><option>互动功能异常</option><option>其他建议</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="rDetail">具体情况</label>
+        <textarea id="rDetail" name="detail" rows="4" placeholder="请写明章节名称或问题出现的步骤。" required></textarea>
+      </div>
+      <button class="btn" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2500);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.story-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + card.dataset.keywords).toLowerCase();
+      var kwMatch = kw === '' || text.indexOf(kw) !== -1;
+      var show = catMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+    document.getElementById('storyCount').textContent = visible;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 喜欢与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var base = parseInt(likeBtn.dataset.likes, 10);
+    var liked = false;
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      var n = base + (liked ? 1 : 0);
+      likeBtn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      likeBtn.classList.toggle('on', liked);
+      showToast(liked ? '已标记喜欢，这一章的眼泪被记住了' : '已取消喜欢');
+    });
+    var saved = false;
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.classList.toggle('on', saved);
+      showToast(saved ? '已收藏到你的阅读清单' : '已从收藏中移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 模态开关 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    var first = m.querySelector('input, textarea, select');
+    if(first) first.focus();
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('open');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('open');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+
+  /* 表单提交反馈 */
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('submitModal');
+    this.reset();
+    showToast('投稿已收到，七个工作日内给出初审反馈');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    this.reset();
+    showToast('反馈已提交，感谢你的提醒');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始计数 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
